@@ -81,18 +81,19 @@ my_building.solve_building_lighting(ill, occupancy)
 ```
 ### Extract Results
 The results are bound to the Building Object, in this example `my_building`
-```python
-my_building.heatingDemand, space heating demand of the building
-my_building.heatingSysElectricity, heating electricity consumption
-my_building.heatingSysFossils, heating fossil fuel consumption 
-my_building.coolingDemand, space cooling demand of the building
-my_building.coolingSysElectricity, electricity consumption from cooling
-my_building.coolingSysFossils, fossil fuel consumption from cooling
-my_building.electricityOut, electricty produced from combined heat pump systems
-my_building.sysTotalEnergy, total exergy consumed (electricity + fossils) for heating and cooling
-my_building.heatingEnergy, total exergy consumed (electricity + fossils) for heating 
-my_building.coolingEnergy, total exergy consumed (electricity + fossils) for cooling
-my_building.COP, COP of the heating or cooling system
 
-mybuilding.lighting_demand, Lighting Energy Required for the timestep
-```
+* **my_building.heatingDemand**: space heating demand of the building
+* **my_building.heatingSysElectricity**: heating electricity consumption
+* **my_building.heatingSysFossils**: heating fossil fuel consumption 
+* **my_building.coolingDemand**: space cooling demand of the building
+* **my_building.coolingSysElectricity**: electricity consumption from cooling
+* **my_building.coolingSysFossils**: fossil fuel consumption from cooling
+* **my_building.electricityOut**: electricty produced from combined heat pump systems
+* **my_building.sysTotalEnergy**: total exergy consumed (electricity + fossils) for heating and cooling
+* **my_building.heatingEnergy**: total exergy consumed (electricity + fossils) for heating 
+* **my_building.coolingEnergy**: total exergy consumed (electricity + fossils) for cooling
+* **my_building.COP**: COP of the heating or cooling system
+* **my_building.has_heating_demand**: Boolean
+* **my_building.has_cooling_demand**: Boolean
+
+* **my_building.lighting_demand**: lighting demand of the office space in Watts
