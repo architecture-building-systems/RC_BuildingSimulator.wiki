@@ -1,18 +1,17 @@
 Welcome to the RC_BuildingSimulator wiki!
 
 ## Getting Started
-[[Installation]]
-
-[[10min guide to your first simulation]]
+* [[Installation]]
+* [[10min guide to your first simulation]]
 
 ## Examples
-[[Example Simulations]]
+* [[Example Simulations]]
+  * [[Hourly Simulation]]
+  * [[Radiation Calculation]]
+  * [[Run Full Annual Simulation]]
 
 ## Developer Guides
-[[buildingPhysics.py]]
-
-[[emissionSystem.py]]
-
-[[supplySystem.py]]
-
-[[radiation.py]]
+* [[buildingPhysics.py]]
+* [[emissionSystem.py]]
+* [[supplySystem.py]]
+* [[radiation.py]]
