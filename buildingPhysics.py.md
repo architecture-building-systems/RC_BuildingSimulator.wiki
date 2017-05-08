@@ -82,3 +82,37 @@ The following emission systems can be selected. For more information about each 
 * AirConditioning
 * FloorHeating
 * TABS: Thermally Activated Building System
+
+
+# solve_building_lighting(illuminance, occupancy)
+Calculates the lighting demand for a set timestep
+
+### Inputs
+* illuminance: illuminance transfered into the building [lumens]
+* Occupancy: probability of full occupancy [%]
+### Return
+* my_building.lighting_demand: lighting demand of the office space in Watts
+
+# solve_building_energy(internal_gains, solar_gains, T_out, T_m_prev)
+Calculates the heating and cooling consumption of a building for a set timestep
+
+### Inputs
+* internal_gains: internal heat gains from people and appliances [W]
+* solar_gains: solar heat gains [W]
+* T_out: Outdoor air temperature [C]
+* T_m_prev: Prevous air temperature [C]
+
+### Return
+
+* my_building.heatingDemand, space heating demand of the building
+* my_building.heatingSysElectricity, heating electricity consumption
+* my_building.heatingSysFossils, heating fossil fuel consumption 
+* my_building.coolingDemand, space cooling demand of the building
+* my_building.coolingSysElectricity, electricity consumption from cooling
+* my_building.coolingSysFossils, fossil fuel consumption from cooling
+* my_building.electricityOut, electricty produced from combined heat pump systems
+* my_building.sysTotalEnergy, total exergy consumed (electricity + fossils) for heating and cooling
+* my_building.heatingEnergy, total exergy consumed (electricity + fossils) for heating 
+* my_building.coolingEnergy, total exergy consumed (electricity + fossils) for cooling
+* my_building.COP, COP of the heating or cooling system
+
