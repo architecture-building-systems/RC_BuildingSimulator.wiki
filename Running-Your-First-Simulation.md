@@ -72,3 +72,83 @@ The default settings are
 	coolingEmissionSystem=emissionSystem.AirConditioning,
 ```
 
+Once initialised, you may solve the building for thermal energy demand and lighting demand 
+
+```python
+#Solve for building energy
+my_building.solve_building_energy(internal_gains, solar_gains, T_air, T_m_prev)
+
+#Solve for building lighting
+my_building.solve_building_lighting(ill, occupancy)
+```
+
+The results are bound to the Building Object, in this example `my_building`
+```python
+my_building.heatingDemand, space heating demand of the building
+my_building.heatingSysElectricity, heating electricity consumption
+my_building.heatingSysFossils, heating fossil fuel consumption 
+my_building.coolingDemand, space cooling demand of the building
+my_building.coolingSysElectricity, electricity consumption from cooling
+my_building.coolingSysFossils, fossil fuel consumption from cooling
+my_building.electricityOut, electricty produced from combined heat pump systems
+my_building.sysTotalEnergy, total exergy consumed (electricity + fossils) for heating and cooling
+my_building.heatingEnergy, total exergy consumed (electricity + fossils) for heating 
+my_building.coolingEnergy, total exergy consumed (electricity + fossils) for cooling
+my_building.COP, COP of the heating or cooling system
+
+mybuilding.lighting_demand, Lighting Energy Required for the timestep
+```
+
+## Radiation Example
+
+In the previous example we assumed that the radiaiton and illuminance trasmitting through the windows were known. This example explains how this value can be calculated
+
+### Import Classes
+```python
+from radiation import Location
+from radiation import Window 
+```
+### Initialise the Location with an EPW (energy plus weather file)
+```python
+#Initialise the Location with a weather file
+Zurich = Location(epwfile_path=os.path.join(mainPath,'auxillary','Zurich-Kloten_2013.epw'))
+```
+
+Weather files can be donwloaded from [the energy plus website](https://energyplus.net/weather)
+
+### Calculate the sun position
+```python
+HOY = 3993 #Hour of the year #9:00 am 16 June
+#Determine the solar azimuth and altitude angle 
+Altitude, Azimuth = Zurich.calc_sun_position(latitude_deg=47.480, longitude_deg=8.536, year=2015, HOY = HOY)
+```
+
+### Define the windows
+```python 
+SouthWindow = Window(azimuth_tilt=0, alititude_tilt = 90, glass_solar_transmittance=0.7,
+		 glass_light_transmittance=0.8, area = 1) 
+EastWindow = Window(azimuth_tilt=90, alititude_tilt = 90, glass_solar_transmittance=0.7,
+		 glass_light_transmittance=0.8, area = 1)
+WestWindow = Window(azimuth_tilt=180, alititude_tilt = 90, glass_solar_transmittance=0.7,
+		 glass_light_transmittance=0.8, area = 1) 
+NorthWindow = Window(azimuth_tilt=270, alititude_tilt = 90, glass_solar_transmittance=0.7,
+		 glass_light_transmittance=0.8, area = 1)  
+RoofAtrium = Window(azimuth_tilt=0, alititude_tilt = 0, glass_solar_transmittance=0.7,
+		 glass_light_transmittance=0.8, area = 1) 
+```
+Here an azimuth tilt of 0 is the south facing position, east is 90
+
+An altitude tilt of 90 is a vertical window, and 0 is a horizontal
+
+### Calculate Solar Gains and illuminance through the window
+
+```python
+### Loop through all windows
+for selected_window in [SouthWindow, EastWindow, WestWindow, NorthWindow, RoofAtrium]:
+	selected_window.calc_solar_gains(sun_altitude = Altitude, sun_azimuth = Azimuth, 
+									normal_direct_radiation= Zurich.weather_data['dirnorrad_Whm2'][HOY], 
+									horizontal_diffuse_radiation = Zurich.weather_data['difhorrad_Whm2'][HOY])
+	selected_window.calc_illuminance(sun_altitude = Altitude, sun_azimuth = Azimuth, 
+									normal_direct_illuminance = Zurich.weather_data['dirnorillum_lux'][HOY], 
+									horizontal_diffuse_illuminance = Zurich.weather_data['difhorillum_lux'][HOY])
+```
