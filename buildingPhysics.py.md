@@ -115,4 +115,8 @@ Calculates the heating and cooling consumption of a building for a set timestep
 * my_building.heatingEnergy, total exergy consumed (electricity + fossils) for heating 
 * my_building.coolingEnergy, total exergy consumed (electricity + fossils) for cooling
 * my_building.COP, COP of the heating or cooling system
+* my_building.has_heating_demand, Boolean
+* my_building.has_cooling_demand, Boolean
+
+
 
