@@ -1,3 +1,5 @@
+Please submit any questions to the [issues tracker](https://github.com/architecture-building-systems/RC_BuildingSimulator/issues)
+
 ## Overview of RC Model
 
 This subsection describes the formulation of a physics-based model to simulate the thermal behaviour of the building using a resistor-capacitor (RC) model. This is based on an electrical analogy corresponding to the equivalent thermal physics. The model, shown in Figure 1, consists of one internal thermal capacitance, and five thermal resistances. This is also known as a 5R1C model and is based on the ISO 13790 standard. 
