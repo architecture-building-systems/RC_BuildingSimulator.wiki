@@ -8,6 +8,9 @@
 ## Examples
 [[Example Simulations]]
 
+## Theory
+[[Theory]]
+
 ## Developer Guides
 [[buildingPhysics.py]]
 
