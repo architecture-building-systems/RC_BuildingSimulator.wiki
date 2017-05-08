@@ -1,6 +1,6 @@
 The examples folder contains some template code which can be expanded to fit your project requirement. If there is something new you would like to try, create an [issue](https://github.com/architecture-building-systems/RC_BuildingSimulator/issues) and we will try to create an example to fit your request.
 
-## Hourly Simulation 
+# Hourly Simulation 
 `HourSimulation.py`
 
 An hourly simulation is the simplest utilisation of this code. We assume that we know:
@@ -14,6 +14,7 @@ An hourly simulation is the simplest utilisation of this code. We assume that we
 
 If the solar gains are not known, then they can be calculated using the `radiation.py` script
 
+### Initialise the Building
 The building to be studied is then created using the Building() class
 
 `my_building = Building(args*)`
@@ -71,7 +72,7 @@ The default settings are
 	heatingEmissionSystem=emissionSystem.NewRadiators,
 	coolingEmissionSystem=emissionSystem.AirConditioning,
 ```
-
+### Solve for Energy and Lighting
 Once initialised, you may solve the building for thermal energy demand and lighting demand 
 
 ```python
@@ -81,7 +82,7 @@ my_building.solve_building_energy(internal_gains, solar_gains, T_air, T_m_prev)
 #Solve for building lighting
 my_building.solve_building_lighting(ill, occupancy)
 ```
-
+### Extract Results
 The results are bound to the Building Object, in this example `my_building`
 ```python
 my_building.heatingDemand, space heating demand of the building
@@ -99,7 +100,7 @@ my_building.COP, COP of the heating or cooling system
 mybuilding.lighting_demand, Lighting Energy Required for the timestep
 ```
 
-## Radiation Example
+# Radiation Example
 
 In the previous example we assumed that the radiaiton and illuminance trasmitting through the windows were known. This example explains how this value can be calculated
 
@@ -169,7 +170,7 @@ print SouthWindow.incident_illuminance #[lumens]
 print SouthWindow.transmitted_illuminance #[lumens]
 ``` 
 
-## Run Annual Simulation
+# Run Annual Simulation
 
 This example combines the above examples to run a building simulation for one year
 
