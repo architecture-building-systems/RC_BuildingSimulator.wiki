@@ -3,12 +3,12 @@
 
 An hourly simulation is the simplest utilisation of this code. We assume that we know:
 
-* T_air: The outside air temperature
-* T_m_prev: The starting building temperature
-* internal_gains: Internal heat gains, in Watts
-* solar_gains: Solar heat gains after transmitting through the winow [Watts]
-* ill: Illuminance after transmitting through the window [Lumens]
-* occupancy: Occupancy for the timestep [probabilty of full occupancy]
+* **T_air**: The outside air temperature
+* **T_m_prev**: The starting building temperature
+* **internal_gains**: Internal heat gains, in Watts
+* **solar_gains**: Solar heat gains after transmitting through the winow [Watts]
+* **ill**: Illuminance after transmitting through the window [Lumens]
+* **occupancy**: Occupancy for the timestep [probabilty of full occupancy]
 
 If the solar gains are not known, then they can be calculated using the `radiation.py` script
 
