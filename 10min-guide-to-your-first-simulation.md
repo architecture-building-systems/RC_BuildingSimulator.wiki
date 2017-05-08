@@ -53,22 +53,22 @@ Office.solve_building_lighting(illuminance=SouthWindow.transmitted_illuminance, 
 
 ## Extract Results
 
-* Office.heatingDemand: space heating demand of the building [Wh/h]
-* Office.heatingSysElectricity: heating electricity consumption [Wh/h]
-* Office.heatingSysFossils: heating fossil fuel consumption  [Wh/h]
-* Office.coolingDemand: space cooling demand of the building [Wh/h]
-* Office.coolingSysElectricity: electricity consumption from cooling [Wh/h]
-* Office.coolingSysFossils: fossil fuel consumption from cooling [Wh/h]
-* Office.electricityOut: electricty produced from combined heat pump systems [Wh/h]
-* Office.sysTotalEnergy: total exergy consumed (electricity + fossils) for heating and cooling [Wh/h]
-* Office.heatingEnergy: total exergy consumed (electricity + fossils) for heating [Wh/h]
-* Office.coolingEnergy: total exergy consumed (electricity + fossils) for cooling [Wh/h]
-* Office.COP: COP of the heating or cooling system
-* Office.has_heating_demand: Boolean
-* Office.has_cooling_demand: Boolean
-* Office.T_air: New air temperature of the building [C]
-* Office.T_m: New thermal mass temperature of the building [C]
-* Office.T_s: New surface temperature[C]
+* **Office.heatingDemand**: space heating demand of the building [Wh/h]
+* **Office.heatingSysElectricity**: heating electricity consumption [Wh/h]
+* **Office.heatingSysFossils**: heating fossil fuel consumption  [Wh/h]
+* **Office.coolingDemand**: space cooling demand of the building [Wh/h]
+* **Office.coolingSysElectricity**: electricity consumption from cooling [Wh/h]
+* **Office.coolingSysFossils**: fossil fuel consumption from cooling [Wh/h]
+* **Office.electricityOut**: electricty produced from combined heat pump systems [Wh/h]
+* **Office.sysTotalEnergy**: total exergy consumed (electricity + fossils) for heating and cooling [Wh/h]
+* **Office.heatingEnergy**: total exergy consumed (electricity + fossils) for heating [Wh/h]
+* **Office.coolingEnergy**: total exergy consumed (electricity + fossils) for cooling [Wh/h]
+* **Office.COP**: COP of the heating or cooling system
+* **Office.has_heating_demand**: Boolean
+* **Office.has_cooling_demand**: Boolean
+* **Office.T_air**: New air temperature of the building [C]
+* **Office.T_m**: New thermal mass temperature of the building [C]
+* **Office.T_s**: New surface temperature[C]
 
 ## Running an annual simulation
 
