@@ -30,13 +30,16 @@ glass_light_transmittance=0.8, area = 4)
 
 ```python
 hour=3993 # define the hour of the year
-Altitude, Azimuth = Zurich.calc_sun_position(latitude_deg=47.480, longitude_deg=8.536, year=2015, HOY=hour)
+Altitude, Azimuth = Zurich.calc_sun_position(latitude_deg=47.480, 
+longitude_deg=8.536, year=2015, HOY=hour)
 #HOY: Hour of the Year
 ```
 
 ## Calculate solar gains and transmitted Illuminance
 ```python
-SouthWindow.calc_solar_gains(sun_altitude = Altitude, sun_azimuth = Azimuth, normal_direct_radiation= Zurich.weather_data['dirnorrad_Whm2'][hour], horizontal_diffuse_radiation = Zurich.weather_data['difhorrad_Whm2'][hour])
+SouthWindow.calc_solar_gains(sun_altitude = Altitude, sun_azimuth = Azimuth, 
+normal_direct_radiation= Zurich.weather_data['dirnorrad_Whm2'][hour], 
+horizontal_diffuse_radiation = Zurich.weather_data['difhorrad_Whm2'][hour])
 
 SouthWindow.calc_illuminance(sun_altitude = Altitude, sun_azimuth = Azimuth, 
 normal_direct_illuminance = Zurich.weather_data['dirnorillum_lux'][hour], 
