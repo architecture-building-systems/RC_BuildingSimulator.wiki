@@ -6,30 +6,29 @@ Initialises a building to be studied
 
 The arguments here are
 
-	window_area: Area of the Glazed Surface in contact with the outside [m2]
-	external_envelope_area: Area of all envelope surfaces, including windows in contact with the outside
-	room_depth: Depth of the modeled building [m]
-	room_width: Width of the modeled building [m]
-	room_height: Height of the modeled building [m]
-	lighting_load: Lighting Load [W/m2] 
-	lighting_control: Lux threshold at which the lights turn on [Lx]
-	U_walls: U value of opaque surfaces  [W/m2K]
-	U_windows: U value of glazed surfaces [W/m2K]
-	ACH_vent: Air changes per hour through ventilation [Air Changes Per Hour]
-	ACH_infl: Air changes per hour through infiltration [Air Changes Per Hour]
-	ventilation_efficiency: The efficiency of the heat recovery system for ventilation. Set to 0 if there is no heat recovery []
-	thermal_capacitance_per_floor_area: Thermal capacitance of the room per floor area [J/m2K]
-	T_set_heating : Thermal heating set point [C]
-	T_set_cooling: Thermal cooling set point [C]
-	max_cooling_energy_per_floor_area: Maximum cooling load. Set to -np.inf for unresctricted cooling [C]
-	max_heating_energy_per_floor_area: Maximum heating load per floor area. Set to no.inf for unrestricted heating [C]
-	heatingSupplySystem: The type of heating system. Choices are DirectHeater, ResistiveHeater, HeatPumpHeater. Direct heater 
-		has no changes to the heating demand load, a resistive heater takes an efficiency into account, and a HeatPumpHeater
-		calculates a COP based on the outdoor and indoor temperature 
-	coolingSupplySystem: The type of cooling system. Choices are DirectCooler HeatPumpCooler. DirectCooler
+* window_area: Area of the Glazed Surface in contact with the outside [m2]
+* external_envelope_area: Area of all envelope surfaces, including windows in contact with the outside
+* room_depth: Depth of the modeled building [m]
+* room_width: Width of the modeled building [m]
+* room_height: Height of the modeled building [m]
+* lighting_load: Lighting Load [W/m2] 
+* lighting_control: Lux threshold at which the lights turn on [Lx]
+* U_walls: U value of opaque surfaces  [W/m2K]
+* U_windows: U value of glazed surfaces [W/m2K]
+* ACH_vent: Air changes per hour through ventilation [Air Changes Per Hour]
+* ACH_infl: Air changes per hour through infiltration [Air Changes Per Hour]
+* ventilation_efficiency: The efficiency of the heat recovery system for ventilation. Set to 0 if there is no heat recovery []
+* thermal_capacitance_per_floor_area: Thermal capacitance of the room per floor area [J/m2K]
+* T_set_heating : Thermal heating set point [C]
+* T_set_cooling: Thermal cooling set point [C]
+* max_cooling_energy_per_floor_area: Maximum cooling load. Set to -np.inf for unresctricted cooling [C]
+* max_heating_energy_per_floor_area: Maximum heating load per floor area. Set to no.inf for unrestricted heating [C]
+* heatingSupplySystem: The type of heating system. Choices are DirectHeater, ResistiveHeater, HeatPumpHeater. Direct heater 
+		has no changes to the heating demand load, a resistive heater takes an efficiency into account, and a HeatPumpHeater calculates a COP based on the outdoor and indoor temperature 
+* coolingSupplySystem: The type of cooling system. Choices are DirectCooler HeatPumpCooler. DirectCooler
 		has no changes to the cooling demand load, a HeatPumpCooler calculates a COP based on the outdoor and indoor temperature 
-	heatingEmissionSystem: How the heat is distrubuted to the building
-	coolingEmissionSystem: How the cooling energy is distributed to the building
+* heatingEmissionSystem: How the heat is distrubuted to the building
+* coolingEmissionSystem: How the cooling energy is distributed to the building
 
 The default settings are
 ```python
