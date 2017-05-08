@@ -1,5 +1,5 @@
 
-This example combines the [[Hourly Simulation]] and [[Radiation Example]] examples with a for loop to run a building simulation for one year
+This example combines the [[Hourly Simulation]] and [[Radiation Calculation]] examples with a for loop to run a building simulation for one year
 
 ### Import Classes
 ```python
