@@ -58,7 +58,7 @@ The default settings are
 
 ### Supply Systems
 
-The following SupplySystems can be selected
+The following SupplySystems can be selected. For more informaiton see the wiki page [[supplySystem.py]] or the `supplySystem.py` script
 
 * **OilBoilderOld**: A boiler with a fuel efficiency of 63%
 * **OilBoilerMed**: A boiler with a fuel effiiency of 82%
@@ -72,7 +72,7 @@ The following SupplySystems can be selected
 
 ### Emission Systems
 
-The following emission systems can be selected. For more information about each system see the `emssionSystem.py` script 
+The following emission systems can be selected. For more information about each system see the wiki page [[emissionSystem.py]] or the `emssionSystem.py` script 
 
 * **OldRadiators**
 * ** NewRadiators **
