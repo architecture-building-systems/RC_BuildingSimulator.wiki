@@ -10,6 +10,9 @@ Welcome to the RC_BuildingSimulator wiki!
   * [[Radiation Calculation]]
   * [[Run Full Annual Simulation]]
 
+## Theory
+* [[Theory]]
+
 ## Developer Guides
 * [[buildingPhysics.py]]
 * [[emissionSystem.py]]
