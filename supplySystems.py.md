@@ -3,7 +3,7 @@ Model of different Supply systems. File utilises a builder pattern methodology. 
 #my_supply = supplySystem.SupplyDirector()
 Initialises the heating / cooling systems manager
 
-# my_supply.setBuilder(my_supplySystem(Load, T_out, heatingSupplyTemperature, coolingSupplyTemperature, has_heating_demand, has_cooling_demand)
+# my_supply.setBuilder(my_supplySystem(Load, T_out, heatingSupplyTemperature, coolingSupplyTemperature, has_heating_demand, has_cooling_demand))
 Set the Supply System type, with input parameters. A list of Supply Sytem types can be found below
 
 ## Input
