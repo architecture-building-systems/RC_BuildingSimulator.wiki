@@ -19,7 +19,7 @@ Initalises a location with an energy plus weather file. For more information see
 
 Each line represents one hour of measured data
 
-# calc_sun_position(latitude_deg, longitude_deg, year, HOY)
+# my_location.calc_sun_position(latitude_deg, longitude_deg, year, HOY)
 
 Calculates the sun position for a specific location in the world, for a specific hour in a year
 
