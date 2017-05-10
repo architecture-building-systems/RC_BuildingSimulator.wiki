@@ -1,3 +1,5 @@
+A `pip install` is currently under development to speed up this process
+
 See the examples folder for example simulations
 
 ## Import Modules
