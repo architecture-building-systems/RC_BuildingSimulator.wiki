@@ -22,6 +22,10 @@ It will take about 5minutes to set up the ubuntu virtual environment, install py
 
 from here type `vagrant ssh` to enter the virtual machine. You will see the normal folder structure. Find the python script you would like to test and run it. If there are any errors, it will most likely be due to some dependency that you have to your own machine. 
 
+## Damn You Pandas!!
+For some reason, `pip3 install pandas` does not work......
+It is therefore excluded from the requirements file, and installed seperately in `bootstrap.sh` as `sudo apt-get install python3-pandas`
+
 ## Debugging Errors
 There are some reasons why the tests may pass on your local machine, but not the virtual machine
 
