@@ -29,6 +29,7 @@ It is therefore excluded from the requirements file, and installed seperately in
 ## Debugging Errors
 There are some reasons why the tests may pass on your local machine, but not the virtual machine
 
+* Plots. It is difficult to plot in a virtual environment. You will have to ssh -X to send the plot to the main computer
 * Check `requirements.txt` to ensure that your modules that you are importing are present 
 * run `vagrant provision` to reinstall any new dependencies
 * The virtual machine runs python3, so ensure that your python modules are py3 compatible. print statements are usually a killer 
