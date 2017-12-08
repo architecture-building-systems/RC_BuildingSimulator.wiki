@@ -20,7 +20,9 @@ From the command line type
 
 It will take about 5minutes to set up the ubuntu virtual environment, install python + dependencies which are included in the `requirements.txt` file. 
 
-from here type `vagrant ssh` to enter the virtual machine. You will see the normal folder structure. Find the python script you would like to test and run it. If there are any errors, it will most likely be due to some dependency that you have to your own machine. 
+from here type `vagrant ssh` to enter the virtual machine. Then type `cd ../../vagrant`.
+
+You will see the normal folder structure. Find the python script you would like to test and run it. If there are any errors, it will most likely be due to some dependency that you have to your own machine. 
 
 ## Damn You Pandas!!
 For some reason, `pip3 install pandas` does not work......
