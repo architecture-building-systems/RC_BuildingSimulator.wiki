@@ -15,6 +15,8 @@ Welcome to the RC_BuildingSimulator wiki!
 
 ## Developer Guides
 * [[Vagrant Environment]]
+
+### Information on major modules
 * [[buildingPhysics.py]]
 * [[emissionSystem.py]]
 * [[supplySystem.py]]
