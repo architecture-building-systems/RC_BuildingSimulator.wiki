@@ -22,7 +22,7 @@ It will take about 5minutes to set up the ubuntu virtual environment, install py
 
 from here type `vagrant ssh` to enter the virtual machine. Then type `cd ../../vagrant`.
 
-You will see the normal folder structure. Find the python script you would like to test and run it. If there are any errors, it will most likely be due to some dependency that you have to your own machine. 
+You will see the normal folder structure. Find the python script you would like to test and run it. If there are any errors, then check the dubugging section below.
 
 ## Damn You Pandas!!
 For some reason, `pip3 install pandas` does not work......
