@@ -28,27 +28,19 @@ Parameters otherwise defined:
 
 # Testing
 
-* Correct response to model and simulation parameters
-  * _Run python model with inputs from GH model and assert results equal_
-  * _Replicate Python unit tests for GH model_
-  * _Check that default values in GH match those in Python_
-  * _Check sensitivity of all inputs_
+* Check Inputs
+  [ ] _Check that default model parameters in GH match those in Python_
+  [ ] _Sense check on ladybug irradiation results_
+  [ ] _Sense check Occupancy schedules and internal gains_
+  [ ] _Check sensitivity of all inputs_
 
-* Correct generation of inputs
-  * Occupancy schedules
-  * Internal gains
+* Check results against Python model
+  [ ] _Replicate single-hour Python unit tests on GH model_
+  [ ] _Run simulation in Python using inputs from GH model. Assert results equal_
 
 * Usability
+  [ ] _Applicability to different workflows_
 
-* Applicability to different workflows
-
-* Hourly Simulation
-  * Check correct outputs for model and simulation inputs
-
-* Period Simulation
-  * Estimate 
-
-Unit tests will be carried out in a Python environment to compare the results of the python based RC model and the Grasshopper based RC model.
 
 
 # Architecture
