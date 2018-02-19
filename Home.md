@@ -21,3 +21,6 @@ Welcome to the RC_BuildingSimulator wiki!
 * [[emissionSystem.py]]
 * [[supplySystem.py]]
 * [[radiation.py]]
+
+### Grasshopper Module
+* [[Grasshopper Module]]
