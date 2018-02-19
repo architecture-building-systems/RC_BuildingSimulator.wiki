@@ -1,18 +1,19 @@
 # Simulation Environment
-
 The simulation environment in Grasshopper is split into four stages:
 
-1. Define Geometry
-2. Calculate hourly irradiation on windows using ladybug
-3. Simulate
-4. Display and export results
+1. Geometry definition
+2. Irradiation calculations with ladybug
+3. Simulation
+4. Results visualisation and export
 
 ## Simulation
 ### Simulation Parameters
+Parameters obtained from weatherfile/ladybug:
 1. Outdoor air temperature
-2. Initial mass temperature
-3. Internal gains 
-4. Solar irradiation
+2. Solar irradiation
+Parameters otherwise defined:
+3. Initial mass temperature
+4. Internal gains 
 5. Occupancy
 
 
