@@ -39,8 +39,8 @@ Parameters otherwise defined:
   - [ ] _Run simulation in Python using inputs from GH model. Assert results equal_
 
 * Usability
-  - [ ] _Applicability to different workflows_
-
+  - [ ] _Come up with use cases_
+  - [ ] _Implement in assignment workflows_
 
 
 # Architecture
