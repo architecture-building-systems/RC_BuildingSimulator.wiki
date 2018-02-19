@@ -29,17 +29,17 @@ Parameters otherwise defined:
 # Testing
 
 * Check Inputs
-  [ ] _Check that default model parameters in GH match those in Python_
-  [ ] _Sense check on ladybug irradiation results_
-  [ ] _Sense check Occupancy schedules and internal gains_
-  [ ] _Check sensitivity of all inputs_
+  - [ ] _Check that default model parameters in GH match those in Python_
+  - [ ] _Sense check on ladybug irradiation results_
+  - [ ] _Sense check Occupancy schedules and internal gains_
+  - [ ] _Check sensitivity of all inputs_
 
 * Check results against Python model
-  [ ] _Replicate single-hour Python unit tests on GH model_
-  [ ] _Run simulation in Python using inputs from GH model. Assert results equal_
+  - [ ] _Replicate single-hour Python unit tests on GH model_
+  - [ ] _Run simulation in Python using inputs from GH model. Assert results equal_
 
 * Usability
-  [ ] _Applicability to different workflows_
+  - [ ] _Applicability to different workflows_
 
 
 
