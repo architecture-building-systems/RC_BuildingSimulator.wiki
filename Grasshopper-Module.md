@@ -1,10 +1,13 @@
-# Structure of a grasshopper simulation environment
+# Simulation Environment
+
+The simulation environment in Grasshopper is split into four stages:
+
 1. Define Geometry
 2. Calculate hourly irradiation on windows using ladybug
 3. Simulate
 4. Display and export results
 
-## Simulate
+## Simulation
 ### Simulation Parameters
 1. Outdoor air temperature
 2. Initial mass temperature
