@@ -31,9 +31,22 @@ Parameters otherwise defined:
 # Architecture
 For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component.
 
-# Testing
+## Feature Wishlist
+ * Faster Irradiation simulation in Ladybug
+ * Clean output component
+ * Result visualisation within Rhino
 
-## Compatibility with Python
+# Testing
+The following aspects need to be tested:
+* Correct response to model and simulation parameters
+* 
+
+Strategy:
+* Replicate Python unit tests for grasshopper component
+* run python model with grasshopper inputs and assert results equal
+* 
+
+## Check against python model
 * Building object
   * Default values in grasshopper match those in python
   * Model inputs all work (overwrite default values)
