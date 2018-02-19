@@ -11,6 +11,7 @@ The simulation environment in Grasshopper is split into four stages:
 Parameters obtained from weatherfile/ladybug:
 1. Outdoor air temperature
 2. Solar irradiation
+
 Parameters otherwise defined:
 3. Initial mass temperature
 4. Internal gains 
