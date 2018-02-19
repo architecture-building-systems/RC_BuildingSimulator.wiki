@@ -1,5 +1,4 @@
 # Simulation Environment
-The simulation environment in Grasshopper is split into four stages:
 
 ## 1. Geometry definition
 Currently a GH defined box with window(s)
@@ -27,33 +26,21 @@ Parameters otherwise defined:
 
 ## 4. Results visualisation and export
 
-# Architecture
-For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component.
-
-## Feature Wishlist
- * Faster Irradiation simulation in Ladybug
- * Clean output component
- * Result visualisation within Rhino
- * Automatic recognition and implementatoin of updates to the python code.
-
 # Testing
-The following aspects need to be tested:
+
 * Correct response to model and simulation parameters
-  * _Run python model with grasshopper inputs and assert results equal_
+  * _Run python model with inputs from GH model and assert results equal_
+  * _Replicate Python unit tests for GH model_
+  * _Check that default values in GH match those in Python_
+  * _Check sensitivity of all inputs_
+
 * Correct generation of inputs
   * Occupancy schedules
   * Internal gains
+
 * Usability
+
 * Applicability to different workflows
-
-Strategy:
-* Replicate Python unit tests for grasshopper component
-
-
-## Check against python model
-* Building object
-  * Default values in grasshopper match those in python
-  * Model inputs all work (overwrite default values)
 
 * Hourly Simulation
   * Check correct outputs for model and simulation inputs
@@ -62,3 +49,13 @@ Strategy:
   * Estimate 
 
 Unit tests will be carried out in a Python environment to compare the results of the python based RC model and the Grasshopper based RC model.
+
+
+# Architecture
+For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component.
+
+## Feature Wishlist
+ * Faster Irradiation simulation in Ladybug
+ * Clean output component
+ * Result visualisation within Rhino
+ * Automatic recognition and implementatoin of updates to the python code.
