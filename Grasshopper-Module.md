@@ -6,7 +6,13 @@ The simulation environment in Grasshopper is split into four stages:
 3. Simulation
 4. Results visualisation and export
 
-## Simulation
+
+## 1. Geometry definition
+## 2. Irradiation calculations with ladybug
+
+## 3. Simulation
+The simulation component brings together all the inputs and runs the RC model on the hours provided.
+
 ### Simulation Parameters
 
 Parameters obtained from weatherfile/ladybug:
@@ -20,7 +26,7 @@ Parameters otherwise defined:
 4. Internal gains 
 5. Occupancy
 
-
+## 4. Results visualisation and export
 
 For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. 
 
