@@ -28,7 +28,20 @@ Parameters otherwise defined:
 
 ## 4. Results visualisation and export
 
-For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. 
-
+# Architecture
+For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component.
 
 # Testing
+
+## Compatibility with Python
+* Building object
+  * Default values in grasshopper match those in python
+  * Model inputs all work (overwrite default values)
+
+* Hourly Simulation
+  * Check correct outputs for model and simulation inputs
+
+* Period Simulation
+  * Estimate 
+
+Unit tests will be carried out in a Python environment to compare the results of the python based RC model and the Grasshopper based RC model.
