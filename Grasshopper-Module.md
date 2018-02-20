@@ -29,8 +29,9 @@ Parameters otherwise defined:
 # Testing
 
 * Check Inputs
-  - [ ] _Sense check on ladybug irradiation results_
-  - [ ] _Sense check Occupancy schedules and internal gains_
+  - [ ] _Check if incident irradiation corresponds to zone geometry_
+  - [ ] _Check if solar gains correspond to incident irradiation_
+  - [ ] _Check if Occupancy schedules and internal gains fall within a reasonable range_
   - [ ] _Check sensitivity of all inputs_
 
 * Check results against Python model
