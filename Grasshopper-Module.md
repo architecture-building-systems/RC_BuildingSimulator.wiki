@@ -1,6 +1,6 @@
-First off, here's the [guide to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This is used as a guide for the Oasys components.
+First off, for all Oasys developers, here's [a handy set of tutorials to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This is used as a guide for the Oasys components.
 
-Wishlist:
+Developer wishlist:
  * Automatically save userobjects and python files to github folders similar to the Ladybug_Export Ladybug component.
  * Automatically detect changes to the main branch of RC_BuildingSimulator and update the BuildingPhysics, EmissionSystems and SupplySystems components.
 
