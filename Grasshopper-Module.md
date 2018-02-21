@@ -1,4 +1,9 @@
-First off, here's a [guide to making Grasshopper Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari.
+First off, here's the [guide to making Ladybug Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Sadeghipour Roudsari. This is used as a guide for the Oasys components.
+
+Wishlist:
+ * Automatically save userobjects and python files to github folders similar to the Ladybug_Export Ladybug component.
+ * Automatically detect changes to the main branch of RC_BuildingSimulator and update the BuildingPhysics, EmissionSystems and SupplySystems components.
+
 
 # Simulation Environment
 
