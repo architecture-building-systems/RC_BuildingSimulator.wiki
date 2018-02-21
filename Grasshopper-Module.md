@@ -1,3 +1,5 @@
+First off, here's a [guide to making Grasshopper Components](https://www.youtube.com/playlist?list=PLkjfDmSc5Orxq-f_fbmu_HV4tE2ZPIdaC), by Mostapha Randouri.
+
 # Simulation Environment
 
 ## 1. Geometry definition
