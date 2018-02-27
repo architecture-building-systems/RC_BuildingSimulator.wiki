@@ -37,25 +37,24 @@ Parameters otherwise defined:
 
 * Check Inputs
   - [ ] _Check if incident irradiation corresponds to zone geometry_
-  - [ ] _Check if solar gains correspond to incident irradiation_
+  - [ ] _Check how solar gains are being calculated from incident irradiation_
   - [ ] _Check if Occupancy schedules and internal gains fall within a reasonable range_
   - [ ] _Check sensitivity of all inputs_
 
 * Check results against Python model
-  - [ ] _Default building parameters should match those in Python model_
-  - [ ] _Replicate single-hour Python unit tests on GH model_
-  - [ ] _Run simulation in Python using inputs from GH model. Assert results equal_
+  - [x] _Default building parameters should match those in Python model_ (the Grasshopper componentincludes the attribute g_windows.)
+  - [x] _Replicate single-hour Python unit tests on GH model_
+  - [ ] _Run simulation in Python using inputs from GH model. Assert results equal to grasshopper outputs_
 
 * Usability
   - [ ] _Come up with use cases_
   - [ ] _Implement in assignment workflows_
 
-
-# Architecture
-For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component.
-
-## Feature Wishlist
+# 5. Feature Wishlist
  * Faster Irradiation simulation in Ladybug
  * Clean output component
  * Result visualisation within Rhino
  * Automatic recognition and implementatoin of updates to the python code.
+
+# 6. Python Compatibility
+For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. When a new version of the building_physics.py, supply_system.py or emission_system.py is created, the code can be pasted in place of the old code in the corresponding Grasshopper user objects.
