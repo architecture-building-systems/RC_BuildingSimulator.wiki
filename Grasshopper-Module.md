@@ -42,7 +42,7 @@ Parameters otherwise defined:
   - [ ] _Check sensitivity of all inputs_
 
 * Check results against Python model
-  - [x] _Default building parameters should match those in Python model_ (the Grasshopper componentincludes the attribute g_windows.)
+  - [x] _Default building parameters should match those in Python model_ (the Grasshopper component includes the attribute g_windows.)
   - [x] _Replicate single-hour Python unit tests on GH model_
   - [ ] _Run simulation in Python using inputs from GH model. Assert results equal to grasshopper outputs_
 
@@ -50,11 +50,11 @@ Parameters otherwise defined:
   - [ ] _Come up with use cases_
   - [ ] _Implement in assignment workflows_
 
-# 5. Feature Wishlist
+# Feature Wishlist
  * Faster Irradiation simulation in Ladybug
  * Clean output component
  * Result visualisation within Rhino
  * Automatic recognition and implementatoin of updates to the python code.
 
-# 6. Python Compatibility
+# Python Compatibility
 For maximum compatibility between the Python version and the RC tool, the classes for Building, Supply and emission systems each have their own component. When a new version of the building_physics.py, supply_system.py or emission_system.py is created, the code can be pasted in place of the old code in the corresponding Grasshopper user objects.
