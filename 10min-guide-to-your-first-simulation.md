@@ -33,8 +33,13 @@ glass_light_transmittance=0.8, area = 4)
 ```python
 hour=3993 # define the hour of the year
 Altitude, Azimuth = Zurich.calc_sun_position(latitude_deg=47.480, 
-longitude_deg=8.536, year=2015, HOY=hour)
-#HOY: Hour of the Year
+longitude_deg=8.536, year=2015, hoy=hour)
+#hoy: Hour of the Year
+```
+## Get Outdoor Temperature
+```python
+# Extract the outdoor temperature in Zurich for that hour
+    t_out = Zurich.weather_data['drybulb_C'][hour]
 ```
 
 ## Calculate solar gains and transmitted Illuminance
@@ -49,7 +54,7 @@ horizontal_diffuse_illuminance = Zurich.weather_data['difhorillum_lux'][hour])
 ```
 ## Solve for building energy and lighting
 ```python
-Office.solve_building_energy(internal_gains=400, solar_gains=SouthWindow.solar_gains,T_out=T_out, T_m_prev=20)
+Office.solve_building_energy(internal_gains=400, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=20)
 Office.solve_building_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=0.8)
 ```
 

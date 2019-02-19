@@ -31,14 +31,14 @@ Office=Building(window_area=4.0,
 				 lighting_control = 300.0,
 				 lighting_utilisation_factor=0.45,
 				 lighting_maintenance_factor=0.9,
-				 U_walls = 0.2,
-				 U_windows = 1.1,
-				 ACH_vent=1.5,
-				 ACH_infl=0.5,
+				 u_walls = 0.2,
+				 u_windows = 1.1,
+				 ach_vent=1.5,
+				 ach_infl=0.5,
 				 ventilation_efficiency=0.6,
 				 thermal_capacitance_per_floor_area = 165000,
-				 T_set_heating = 20.0,
-				 T_set_cooling = 26.0,
+				 t_set_heating = 20.0,
+				 t_set_cooling = 26.0,
 				 max_cooling_energy_per_floor_area=-np.inf,
 				 max_heating_energy_per_floor_area=np.inf,
 				 heatingSupplySystem=supplySystem.OilBoilerMed,
@@ -65,7 +65,7 @@ gain_per_person = 100 #W per person
 appliance_gains= 14 #W per sqm
 max_occupancy=3.0
 #Starting temperature of the builidng
-T_m_prev=20
+t_m_prev=20
 ```
 
 ### Loop through all 8760 hours of the year and solve
@@ -78,7 +78,7 @@ for hour in range(8760):
 	internal_gains = occupancy*gain_per_person + appliance_gains*Office.floor_area
 
 	#Extract the outdoor temperature in Zurich for that hour
-	T_out = Zurich.weather_data['drybulb_C'][hour]
+	t_out = Zurich.weather_data['drybulb_C'][hour]
 
 	Altitude, Azimuth = Zurich.calc_sun_position(latitude_deg=47.480, longitude_deg=8.536, year=2015, HOY=hour)
 
@@ -91,12 +91,12 @@ for hour in range(8760):
 								horizontal_diffuse_illuminance = Zurich.weather_data['difhorillum_lux'][hour])
 
 
-	Office.solve_building_energy(internal_gains=internal_gains, solar_gains=SouthWindow.solar_gains,T_out=T_out, T_m_prev=T_m_prev)
+	Office.solve_building_energy(internal_gains=internal_gains, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=t_m_prev)
 
 	Office.solve_building_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=occupancy)
 
 	#Set the previous temperature for the next time step
-	T_m_prev=Office.T_m_next
+	t_m_prev=Office.t_m_next
 
 ```
 
