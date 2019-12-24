@@ -1,6 +1,6 @@
 buildingPhysics.py contains the thermodynamic model which calculates the energy demand and temperatures of the building. It is based on the ISO-13790 standard. Here we will explain the main methods and classes
 
-# buildingPhysics.Building(args*)
+## buildingPhysics.Building(args*)
 
 Initialises a building to be studied 
 
@@ -82,7 +82,8 @@ The following emission systems can be selected. For more information about each 
 * ** TABS: Thermally Activated Building System**
 
 
-# solve_building_lighting(illuminance, occupancy)
+## solve_building_lighting(illuminance, occupancy)
+
 Calculates the lighting demand for a set timestep
 
 ### Inputs
@@ -91,7 +92,7 @@ Calculates the lighting demand for a set timestep
 ### Return
 * **my_building.lighting_demand**: lighting demand of the office space in Watts
 
-# solve_building_energy(internal_gains, solar_gains, T_out, T_m_prev)
+## solve_building_energy(internal_gains, solar_gains, T_out, T_m_prev)
 Calculates the heating and cooling consumption of a building for a set timestep
 
 ### Inputs
@@ -115,6 +116,17 @@ Calculates the heating and cooling consumption of a building for a set timestep
 * **my_building.COP**: COP of the heating or cooling system
 * **my_building.has_heating_demand**: Boolean
 * **my_building.has_cooling_demand**: Boolean
+
+# Some Important Values
+
+### Thermal Capacitance
+`thermal_capacitance_per_floor_area`
+
+Very light: 80 000 
+Light: 110 000 
+Medium: 165 000
+Heavy: 260 000
+Very heavy:370 000
 
 
 
