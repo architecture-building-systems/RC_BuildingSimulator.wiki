@@ -122,11 +122,13 @@ Calculates the heating and cooling consumption of a building for a set timestep
 ### Thermal Capacitance
 `thermal_capacitance_per_floor_area`
 
-Very light: 80 000 
-Light: 110 000 
-Medium: 165 000
-Heavy: 260 000
-Very heavy:370 000
+* Very light: 80 000 
+* Light: 110 000 
+* Medium: 165 000
+* Heavy: 260 000
+* Very heavy:370 000
+
+Source: Section 12.3.1.2 of ISO 13790
 
 
 
