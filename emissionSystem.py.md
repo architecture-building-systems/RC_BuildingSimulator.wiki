@@ -1,9 +1,13 @@
 Model of different Emission systems using a builder pattern. New Emission Systems can be introduced by adding new classes
 
-# my_emission_director = emissionSystem.EmissionDirector()
+```
+my_emission_director = emissionSystem.EmissionDirector()
+```
 Initialises an emission systems manager
 
-# my_emission_director.setBuilder(my_emission_system(energy_demand))
+```
+my_emission_director.setBuilder(my_emission_system(energy_demand))
+```
 Set the Emission System type, with the energy demand of that space. *my_emission_system* can be replaced by any of the classes listed in the Builder Options section below
 
 ### Input
