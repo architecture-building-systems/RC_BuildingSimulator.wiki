@@ -122,6 +122,8 @@ Calculates the heating and cooling consumption of a building for a set timestep
 ### Thermal Capacitance
 `thermal_capacitance_per_floor_area`
 
+_J/m2/K_
+
 * Very light: 80 000 
 * Light: 110 000 
 * Medium: 165 000
