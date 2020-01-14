@@ -39,7 +39,7 @@ Initialises a Window
 ### Inputs
 * azimuth_tilt: Angle of window relative to the south facing side [degrees]
   * south facing window: azimuth_tilt = 0
-  * east facing window: azimuth_tilt = 90
+  * west facing window: azimuth_tilt = 90
 * altitude_tilt: Angle of window relative to the horizontal plane [degrees], (default = 90)
   * Vertical window: altitude_tilt = 90
   * Horizontal window: alititude_tilt = 0
