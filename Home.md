@@ -16,11 +16,11 @@ Welcome to the RC_BuildingSimulator wiki!
 ## Developer Guides
 * [[Vagrant Environment]]
 
-### Information on major modules
+#### Information on major modules
 * [[buildingPhysics.py]]
 * [[emissionSystem.py]]
 * [[supplySystem.py]]
 * [[radiation.py]]
 
-### Grasshopper Module
+#### Grasshopper Module
 * [[Grasshopper Module]]
