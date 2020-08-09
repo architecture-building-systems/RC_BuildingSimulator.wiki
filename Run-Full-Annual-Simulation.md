@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib
-from buildingPhysics import Building #Importing Building Class
+from buildingPhysics import Zone #Importing Zone Class
 import supplySystem
 import emissionSystem
 from radiation import Location
@@ -22,8 +22,8 @@ Zurich = Location(epwfile_path='Zurich-Kloten_2013.epw')
 
 ### Initialise Building study 
 ```python
-Office=Building(window_area=4.0,
-				 external_envelope_area=15.0,
+Office=Zone(window_area=4.0,
+				 walls_area=15.0,
 				 room_depth=7.0,
 				 room_width=5.0,
 				 room_height=3.0,
@@ -91,9 +91,9 @@ for hour in range(8760):
 								horizontal_diffuse_illuminance = Zurich.weather_data['difhorillum_lux'][hour])
 
 
-	Office.solve_building_energy(internal_gains=internal_gains, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=t_m_prev)
+	Office.solve_energy(internal_gains=internal_gains, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=t_m_prev)
 
-	Office.solve_building_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=occupancy)
+	Office.solve_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=occupancy)
 
 	#Set the previous temperature for the next time step
 	t_m_prev=Office.t_m_next
