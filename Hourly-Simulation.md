@@ -21,9 +21,9 @@ The arguments here are
 
 * **window_area**: Area of the Glazed Surface in contact with the outside [m2]
 * **walls_area**: Area of non glazed surfaces to the outside [m2]
-* **room_depth**: Depth of the modeled building [m]
-* **room_width**: Width of the modeled building [m]
-* **room_height**: Height of the modeled building [m]
+* **floor_area**: floor area of zone [m2]
+* **room_vol**: volume of interior zone [m3]
+* **total_internal_area**: total internal surface area. walls, windows ceiling, floor [m2]
 * **lighting_load**: Lighting Load [W/m2] 
 * **lighting_control**: Lux threshold at which the lights turn on [Lx]
 * **u_walls**: U value of opaque surfaces  [W/m2K]
@@ -47,9 +47,9 @@ The default settings are
 ```python
  window_area=4.0,
  external_envelope_area=15.0,
- room_depth=7.0,
- room_width=5.0,
- room_height=3.0,
+ floor_area=35.0,
+ room_vol=105,
+ total_internal_area=142.0,
  lighting_load=11.7,
  lighting_control=300.0,
  lighting_utilisation_factor=0.45,
