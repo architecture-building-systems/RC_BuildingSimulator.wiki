@@ -1,3 +1,5 @@
+## NOTE: This is no longer necessary as we have a python pipeline which will check the code for consistency
+
 Testing of the Sofware is done within the Vagrant environment to maintain consistency between platforms
 www.vagrantup.com
 
