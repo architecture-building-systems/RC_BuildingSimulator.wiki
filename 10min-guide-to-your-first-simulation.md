@@ -6,7 +6,7 @@ See the examples folder for example simulations
 ```python
 import numpy as np
 import pandas as pd
-from buildingPhysics import Building #Importing Building Class
+from buildingPhysics import Zone #Importing Zone Class
 import supplySystem
 import emissionSystem
 from radiation import Location
@@ -18,7 +18,7 @@ from radiation import Window
 # Initialise Zurich location with a Zurich weather file in the auxillary folder
 Zurich = Location(epwfile_path='Zurich-Kloten_2013.epw')
 # Initialise a building with default parameters
-Office = Building()
+Office = Zone()
 ```
 A full description of inputs for Building() can be found in [[buildingPhysics.py]] documentation
 
@@ -54,8 +54,8 @@ horizontal_diffuse_illuminance = Zurich.weather_data['difhorillum_lux'][hour])
 ```
 ## Solve for building energy and lighting
 ```python
-Office.solve_building_energy(internal_gains=400, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=20)
-Office.solve_building_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=0.8)
+Office.solve_energy(internal_gains=400, solar_gains=SouthWindow.solar_gains,t_out=t_out, t_m_prev=20)
+Office.solve_lighting(illuminance=SouthWindow.transmitted_illuminance, occupancy=0.8)
 ```
 
 ## Extract Results
