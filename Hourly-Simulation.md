@@ -12,15 +12,15 @@ An hourly simulation is the simplest utilisation of this code. We assume that we
 
 If the solar gains are not known, then they can be calculated using the `radiation.py` script
 
-### Initialise the Building
-The building to be studied is then created using the Building() class
+### Initialise the Zone
+The building to be studied is then created using the Zone() class
 
-`my_building = Building(args*)`
+`my_building = Zone(args*)`
 
 The arguments here are
 
 * **window_area**: Area of the Glazed Surface in contact with the outside [m2]
-* **external_envelope_area**: Area of all envelope surfaces, including windows in contact with the outside
+* **walls_area**: Area of non glazed surfaces to the outside [m2]
 * **room_depth**: Depth of the modeled building [m]
 * **room_width**: Width of the modeled building [m]
 * **room_height**: Height of the modeled building [m]
@@ -74,10 +74,10 @@ Once initialised, you may solve the building for thermal energy demand and light
 
 ```python
 #Solve for building energy
-my_building.solve_building_energy(internal_gains, solar_gains, t_air, t_m_prev)
+my_building.solve_energy(internal_gains, solar_gains, t_air, t_m_prev)
 
 #Solve for building lighting
-my_building.solve_building_lighting(ill, occupancy)
+my_building.solve_lighting(ill, occupancy)
 ```
 ### Extract Results
 The results are bound to the Building Object, in this example `my_building`
