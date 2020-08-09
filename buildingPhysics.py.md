@@ -6,13 +6,13 @@ Initialises a building to be studied
 
 The arguments here are
 * **window_area**: Area of the Glazed Surface in contact with the outside [m2]
-* **external_envelope_area**: Area of all envelope surfaces, including windows in contact with the outside
+* **walls_area**: Area of all non glazed (opaque) surfaces, with contact to the exterior. Including roofs [m2]
 * **room_depth**: Depth of the modeled building [m]
 * **room_width**: Width of the modeled building [m]
 * **room_height**: Height of the modeled building [m]
 * **lighting_load**: Lighting Load [W/m2] 
 * **lighting_control**: Lux threshold at which the lights turn on [Lx]
-* **U_walls**: U value of opaque surfaces  [W/m2K]
+* **U_walls**: average U value of opaque surfaces  [W/m2K]
 * **U_windows**: U value of glazed surfaces [W/m2K]
 * **ACH_vent**: Air changes per hour through ventilation [Air Changes Per Hour]
 * **ACH_infl**: Air changes per hour through infiltration [Air Changes Per Hour]
@@ -32,7 +32,7 @@ The arguments here are
 The default settings are
 ```python
 	window_area=4.0,
-	external_envelope_area=15.0,
+	walls_area=11.0,
 	room_depth=7.0,
 	room_width=5.0,
 	room_height=3.0,
@@ -82,7 +82,7 @@ The following emission systems can be selected. For more information about each 
 * ** TABS: Thermally Activated Building System**
 
 
-## solve_building_lighting(illuminance, occupancy)
+## solve_lighting(illuminance, occupancy)
 
 Calculates the lighting demand for a set timestep
 
@@ -92,7 +92,7 @@ Calculates the lighting demand for a set timestep
 ### Return
 * **my_building.lighting_demand**: lighting demand of the office space in Watts
 
-## solve_building_energy(internal_gains, solar_gains, T_out, T_m_prev)
+## solve_energy(internal_gains, solar_gains, T_out, T_m_prev)
 Calculates the heating and cooling consumption of a building for a set timestep
 
 ### Inputs
