@@ -12,6 +12,8 @@ The arguments here are
 * **total_internal_area**: area of all surfaces facing the room. A_t [m2][m2]
 * **lighting_load**: Lighting Load [W/m2] 
 * **lighting_control**: Lux threshold at which the lights turn on [Lx]
+* **lighting_utilisation_factor**: A factor that is determines how much natural solar lumminace is effectively utilised in the space.  Environmental Science Handbook, SV Szokolay, Section 2.2.1.3 [1- full utilisation, 0 - no utilisation]
+* **lighting_maintenance_facotor**: A factor based on how dirty the windows are. Environmental Science Handbook, SV Szokolay, Section 2.2.1.3 [1- full transmission, 0 - no transmission]
 * **U_walls**: average U value of opaque surfaces  [W/m2K]
 * **U_windows**: U value of glazed surfaces [W/m2K]
 * **ACH_vent**: Air changes per hour through ventilation [Air Changes Per Hour]
